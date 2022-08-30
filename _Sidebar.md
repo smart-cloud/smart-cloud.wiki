@@ -1,0 +1,15 @@
+1、工具类
+2、测试用例
+3、脱敏
+4、代码生成
+5、elasticsearch多数据源
+6、openfeign
+7、全局id生成器
+8、国际化
+9、方法切面日志
+10、接口mock
+11、分库分表
+12、单表CRUD
+13、rabbitmq
+14、redis
+15、web
